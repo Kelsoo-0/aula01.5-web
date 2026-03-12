@@ -7,7 +7,7 @@ Entender o **GitHub como plataforma**, como ele se conecta ao Git local e como o
 ---
 
 ## O que é GitHub (sem romantizar)
-
+                            add
 GitHub **não é Git**.
 
 - **Git** → ferramenta de versionamento (local)
